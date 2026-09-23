@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Контакты — SdAssistance</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="header"><a class="logo" href="index.html"><span>SD</span> Assistance</a>
+        <nav class="nav"><a href="catalog.html">Каталог</a><a href="how-it-works.html">Как это работает</a><a
+                href="about.html">О компании</a><a href="contacts.html">Контакты</a></nav><a class="login"
+            href="login.html">Войти</a>
+    </header>
+    <main class="page section">
+        <p class="eyebrow">Мы на связи ежедневно</p>
+        <h1>Контакты</h1>
+        <div class="contacts-grid">
+            <form id="contactForm" class="form">
+                <h2>Оставьте заявку</h2><label>Имя<input required name="name"
+                        placeholder="Как к вам обращаться"></label><label>Телефон<input required name="phone"
+                        pattern="[0-9+ ()-]{7,}" placeholder="+7 999 000-00-00"></label><label>Сообщение<textarea
+                        name="message" placeholder="Вопрос по лоту или услуге"></textarea></label><button
+                    class="button button-dark">Отправить</button>
+            </form>
+            <div>
+                <div class="contact-text">
+                    <h2>Шоу-рум</h2>
+                    <p>г. Москва, Ленинградский проспект, 39</p>
+                    <p>+7 (495) 125-30-30<br>hello@sdassistance.ru</p>
+                    <p>Ежедневно, 09:00–21:00</p>
+                </div><iframe class="map" title="Карта офиса SdAssistance"
+                    src="https://yandex.ru/map-widget/v1/?um=constructor%3A9eb4d9d3e2af7bdc34346bda052a214bfb7784d6ed4c9d5a9a28090b8be24673&amp;source=constructor"
+                    loading="lazy"></iframe>
+            </div>
+        </div>
+    </main>
+    <div class="toast"></div>
+    <script src="site.js"></script>
+    <script>contactForm.addEventListener('submit', e => {e.preventDefault(); showToast('Заявка отправлена. Мы свяжемся с вами в течение 15 минут.'); contactForm.reset()})</script>
+</body>
+
+</html>

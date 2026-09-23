@@ -1,0 +1,438 @@
+{
+  "lots": [
+    {
+      "id": 1,
+      "brand": "Porsche",
+      "model": "911 Carrera 4S",
+      "year": 2021,
+      "mileage": 18540,
+      "price": 10850000,
+      "image": "https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 2,
+      "brand": "BMW",
+      "model": "X5 xDrive40i",
+      "year": 2022,
+      "mileage": 31220,
+      "price": 8040000,
+      "image": "https://images.unsplash.com/photo-1556189250-72ba954cfc2b?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 3,
+      "brand": "Mercedes-Benz",
+      "model": "E 300 4MATIC",
+      "year": 2021,
+      "mileage": 42900,
+      "price": 5250000,
+      "image": "https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 4,
+      "brand": "Audi",
+      "model": "RS Q8",
+      "year": 2020,
+      "mileage": 36700,
+      "price": 9460000,
+      "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 5,
+      "brand": "BMW",
+      "model": "M4 Competition",
+      "year": 2022,
+      "mileage": 12100,
+      "price": 8980000,
+      "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 6,
+      "brand": "Audi",
+      "model": "A6 45 TFSI",
+      "year": 2021,
+      "mileage": 48300,
+      "price": 4850000,
+      "image": "https://images.unsplash.com/photo-1542282088-72c9c27ed0cd?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 7,
+      "brand": "Volvo",
+      "model": "XC90 B6",
+      "year": 2022,
+      "mileage": 22100,
+      "price": 7250000,
+      "image": "https://images.unsplash.com/photo-1563720223485-7f059b8a5521?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 8,
+      "brand": "Lexus",
+      "model": "RX 350",
+      "year": 2021,
+      "mileage": 39000,
+      "price": 6190000,
+      "image": "https://images.unsplash.com/photo-1621007947382-bb3c3994e3fb?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 9,
+      "brand": "Toyota",
+      "model": "Land Cruiser 300",
+      "year": 2022,
+      "mileage": 17800,
+      "price": 11200000,
+      "image": "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 10,
+      "brand": "Tesla",
+      "model": "Model Y Long Range",
+      "year": 2022,
+      "mileage": 26300,
+      "price": 6100000,
+      "image": "https://images.unsplash.com/photo-1617788138017-80ad40651399?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 11,
+      "brand": "Mercedes-Benz",
+      "model": "GLE 450",
+      "year": 2021,
+      "mileage": 44300,
+      "price": 8990000,
+      "image": "https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 12,
+      "brand": "BMW",
+      "model": "530d xDrive",
+      "year": 2020,
+      "mileage": 57300,
+      "price": 5040000,
+      "image": "https://images.unsplash.com/photo-1523983388277-336a66bf9bcd?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 13,
+      "brand": "Audi",
+      "model": "Q7 45 TDI",
+      "year": 2020,
+      "mileage": 62800,
+      "price": 6190000,
+      "image": "https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 14,
+      "brand": "Porsche",
+      "model": "Cayenne Coupe",
+      "year": 2021,
+      "mileage": 28600,
+      "price": 10490000,
+      "image": "https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 15,
+      "brand": "Genesis",
+      "model": "GV80",
+      "year": 2022,
+      "mileage": 19200,
+      "price": 6950000,
+      "image": "https://images.unsplash.com/photo-1494905998402-395d579af36f?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 16,
+      "brand": "Mazda",
+      "model": "CX-9",
+      "year": 2021,
+      "mileage": 35200,
+      "price": 4200000,
+      "image": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 17,
+      "brand": "Kia",
+      "model": "Sorento",
+      "year": 2022,
+      "mileage": 29400,
+      "price": 3850000,
+      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 18,
+      "brand": "Hyundai",
+      "model": "Palisade",
+      "year": 2021,
+      "mileage": 47700,
+      "price": 4390000,
+      "image": "https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 19,
+      "brand": "Volkswagen",
+      "model": "Touareg",
+      "year": 2021,
+      "mileage": 40800,
+      "price": 5540000,
+      "image": "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 20,
+      "brand": "Land Rover",
+      "model": "Range Rover Sport",
+      "year": 2020,
+      "mileage": 51800,
+      "price": 8150000,
+      "image": "https://images.unsplash.com/photo-1609521263047-f8f205293f24?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 21,
+      "brand": "Nissan",
+      "model": "X-Trail",
+      "year": 2020,
+      "mileage": 64400,
+      "price": 2750000,
+      "image": "https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 22,
+      "brand": "Skoda",
+      "model": "Kodiaq",
+      "year": 2021,
+      "mileage": 53800,
+      "price": 3470000,
+      "image": "https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 23,
+      "brand": "Jaguar",
+      "model": "F-Pace",
+      "year": 2021,
+      "mileage": 34700,
+      "price": 6450000,
+      "image": "https://images.unsplash.com/photo-1567818735868-e71b99932e29?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 24,
+      "brand": "Infiniti",
+      "model": "QX80",
+      "year": 2020,
+      "mileage": 58500,
+      "price": 5880000,
+      "image": "https://images.unsplash.com/photo-1605559424843-9e8a5f5a1f0e?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 25,
+      "brand": "Honda",
+      "model": "CR-V",
+      "year": 2021,
+      "mileage": 46900,
+      "price": 3290000,
+      "image": "https://images.unsplash.com/photo-1549399542-7e3f8b79c341?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 26,
+      "brand": "Toyota",
+      "model": "Camry",
+      "year": 2021,
+      "mileage": 55100,
+      "price": 3550000,
+      "image": "https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 27,
+      "brand": "BMW",
+      "model": "X3 xDrive30i",
+      "year": 2021,
+      "mileage": 37600,
+      "price": 5690000,
+      "image": "https://images.unsplash.com/photo-1551830820-330a71b99659?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 28,
+      "brand": "Audi",
+      "model": "A4 45 TFSI",
+      "year": 2021,
+      "mileage": 33200,
+      "price": 4170000,
+      "image": "https://images.unsplash.com/photo-1533106418989-88406c7cc8ca?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 29,
+      "brand": "Tesla",
+      "model": "Model 3 Performance",
+      "year": 2021,
+      "mileage": 29800,
+      "price": 4950000,
+      "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    },
+    {
+      "id": 30,
+      "brand": "Lexus",
+      "model": "ES 250",
+      "year": 2021,
+      "mileage": 41700,
+      "price": 4720000,
+      "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85",
+      "status": "active"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "name": "Анна Смирнова",
+      "email": "anna@example.com",
+      "role": "buyer"
+    },
+    {
+      "id": 2,
+      "name": "Алексей Иванов",
+      "email": "alex@example.com",
+      "role": "buyer"
+    },
+    {
+      "id": 3,
+      "name": "Мария Орлова",
+      "email": "maria@example.com",
+      "role": "buyer"
+    },
+    {
+      "id": 4,
+      "name": "Сергей Волков",
+      "email": "sergey@example.com",
+      "role": "buyer"
+    },
+    {
+      "id": 5,
+      "name": "Елена Белова",
+      "email": "elena@example.com",
+      "role": "buyer"
+    },
+    {
+      "id": 6,
+      "name": "Игорь Романов",
+      "email": "igor@example.com",
+      "role": "buyer"
+    },
+    {
+      "id": 7,
+      "name": "Ольга Котова",
+      "email": "olga@example.com",
+      "role": "buyer"
+    },
+    {
+      "id": 8,
+      "name": "Артём Лебедев",
+      "email": "artem@example.com",
+      "role": "buyer"
+    },
+    {
+      "id": 9,
+      "name": "Виктория Соколова",
+      "email": "vika@example.com",
+      "role": "buyer"
+    },
+    {
+      "id": 10,
+      "name": "Дмитрий Морозов",
+      "email": "dmitry@example.com",
+      "role": "manager"
+    }
+  ],
+  "favorites": [
+    {
+      "id": 1,
+      "userId": 1,
+      "lotId": 1
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "lotId": 4
+    },
+    {
+      "id": 4,
+      "userId": 1,
+      "lotId": 10
+    },
+    {
+      "id": 5,
+      "userId": 1,
+      "lotId": 14
+    },
+    {
+      "id": 6,
+      "userId": 2,
+      "lotId": 2
+    },
+    {
+      "id": 7,
+      "userId": 2,
+      "lotId": 6
+    },
+    {
+      "id": 8,
+      "userId": 2,
+      "lotId": 11
+    },
+    {
+      "id": 9,
+      "userId": 2,
+      "lotId": 15
+    },
+    {
+      "id": 10,
+      "userId": 2,
+      "lotId": 19
+    },
+    {
+      "id": 11,
+      "userId": 3,
+      "lotId": 9
+    },
+    {
+      "id": 12,
+      "userId": 3,
+      "lotId": 12
+    },
+    {
+      "id": 13,
+      "userId": 3,
+      "lotId": 18
+    },
+    {
+      "id": 14,
+      "userId": 3,
+      "lotId": 23
+    },
+    {
+      "id": 15,
+      "userId": 3,
+      "lotId": 29
+    }
+  ]
+}

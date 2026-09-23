@@ -1,0 +1,138 @@
+/* Страница 404 использует палитру и режимы доступности SDAssistance. */
+.not-found-page {
+    position: relative;
+    isolation: isolate;
+    display: grid;
+    place-items: center;
+    min-height: calc(100vh - 240px);
+    padding: 120px 24px 80px;
+    overflow: hidden;
+    background: linear-gradient(135deg, #f1f8ff 0%, #fff 55%, #e1edf8 100%)
+}
+
+.not-found-code {
+    position: absolute;
+    z-index: -1;
+    top: 48%;
+    left: 50%;
+    margin: 0;
+    transform: translate(-50%, -50%);
+    font: 800 clamp(180px, 36vw, 550px)/.72 Arial, sans-serif;
+    letter-spacing: -.09em;
+    color: #d8e7f4;
+    user-select: none
+}
+
+.not-found-card {
+    width: min(610px, 100%);
+    padding: clamp(32px, 6vw, 64px);
+    border: 1px solid #d7e4ef;
+    background: #fffffff2;
+    text-align: center;
+    box-shadow: 0 24px 65px #17446d18
+}
+
+.not-found-card .eyebrow {
+    margin: 13px 0 12px;
+    color: #597795
+}
+
+.not-found-icon {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    margin: auto;
+    border-radius: 50%;
+    background: #1e4b79;
+    color: #fff;
+    font-size: 29px;
+    line-height: 1
+}
+
+.not-found-card h1 {
+    margin: 0;
+    color: #173f69;
+    font-size: clamp(29px, 4vw, 46px);
+    letter-spacing: -1.7px
+}
+
+.not-found-card>p:not(.eyebrow) {
+    max-width: 430px;
+    margin: 19px auto 0;
+    color: #607a95;
+    font-size: 14px;
+    line-height: 1.65
+}
+
+.not-found-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    margin-top: 31px
+}
+
+.not-found-actions .button {
+    min-width: 176px;
+    background: #1e4b79;
+    color: #fff;
+    font-size: 12px
+}
+
+.not-found-home {
+    color: #245785;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid currentColor;
+    padding-bottom: 3px
+}
+
+html[data-theme=dark] .not-found-page {
+    background: linear-gradient(135deg, #132438, #1c1c1b)
+}
+
+html[data-theme=dark] .not-found-code {
+    color: #263f57
+}
+
+html[data-theme=dark] .not-found-card {
+    background: #202a35ed;
+    border-color: #465d72
+}
+
+html[data-theme=dark] .not-found-card h1,
+html[data-theme=dark] .not-found-home {
+    color: #eaf3fb
+}
+
+html[data-theme=dark] .not-found-card>p:not(.eyebrow),
+html[data-theme=dark] .not-found-card .eyebrow {
+    color: #b7c9db
+}
+
+@media(max-width:600px) {
+    .not-found-page {
+        min-height: calc(100vh - 210px);
+        padding: 96px 16px 56px
+    }
+
+    .not-found-card {
+        padding: 35px 22px
+    }
+
+    .not-found-actions {
+        display: grid;
+        gap: 20px
+    }
+
+    .not-found-home {
+        justify-self: center
+    }
+
+    .not-found-code {
+        font-size: 220px
+    }
+}

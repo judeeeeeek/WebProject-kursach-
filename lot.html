@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Подробный просмотр лота — SdAssistance</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header class="header"></header>
+    <main class="lot-workspace">
+        <p class="crumbs">Главная&nbsp; · &nbsp;Активные лоты&nbsp; · &nbsp;Лот № 2112-0807</p>
+        <div class="lot-title-row">
+            <h1>Лот № 2112-0807</h1>
+            <div><button type="button">Условия продажи</button><button type="button">Проверить в
+                    ГИБДД</button><b>14:59:15</b></div>
+        </div>
+        <section class="lot-main-card">
+            <div class="gallery"><img id="mainLotImage" src="assets/audi.png" alt="Автомобиль">
+                <div class="thumbs"><button type="button"><img src="assets/audi.png"
+                            alt="Первое фото автомобиля"></button><button type="button"><img src="assets/mazda.png"
+                            alt="Второе фото автомобиля"></button><button type="button"><img src="assets/abarth.png"
+                            alt="Третье фото автомобиля"></button><button type="button"><img src="assets/audi.png"
+                            alt="Четвертое фото автомобиля"></button><button type="button">Еще фото</button></div>
+            </div>
+            <article>
+                <h2 id="lotName">Audi e-tron</h2>
+                <p class="seller">Продавец: ООО «Ромашка», Москва <span>◷ До 5 ч 5 мин</span></p>
+                <dl class="lot-short">
+                    <div>
+                        <dt>Дата и время окончания</dt>
+                        <dd>25.04.2023 · 15:00</dd>
+                    </div>
+                    <div>
+                        <dt>Год выпуска</dt>
+                        <dd id="lotYear">2021</dd>
+                    </div>
+                    <div>
+                        <dt>КПП</dt>
+                        <dd>АКПП</dd>
+                    </div>
+                    <div>
+                        <dt>Пробег</dt>
+                        <dd id="lotMileage">85 000 км</dd>
+                    </div>
+                    <div>
+                        <dt>Двигатель</dt>
+                        <dd>2.8 л · 250 л.с. · Бензин</dd>
+                    </div>
+                </dl>
+                <div class="lot-price"><small>Текущая цена</small><strong id="lotPrice">1 405 000
+                        ₽</strong><small>Последняя ставка: участник 8 · 18.12.2021 18:44</small><button id="bidButton"
+                        type="button">Сделать ставку</button></div>
+            </article>
+        </section>
+        <nav class="lot-tabs"><a class="active" href="#description">Описание</a><a href="#condition">Техническое
+                состояние</a><a href="#comments">Комментарии</a><a href="#documents">Документы</a><a
+                href="#offers">Дополнительные торги</a></nav>
+        <section class="lot-specs" id="description">
+            <div>
+                <p>Вид страхования <b>КАСКО</b></p>
+                <p>Тип аукциона <b>Открытый</b></p>
+                <p>Начало торгов <b>16 янв. 2023 | 15:30</b></p>
+                <p>Окончание торгов <b>16 янв. 2023 | 15:30</b></p>
+                <p>VIN номер <b>15548789662154848</b></p>
+            </div>
+            <div>
+                <p>Срок обязательного предложения <b>45</b></p>
+                <p>Регион <b>Москва</b></p>
+                <p>Город <b>Москва</b></p>
+                <p>Модель <b id="lotModel">e-tron</b></p>
+                <p>Марка <b id="lotBrand">Audi</b></p>
+            </div>
+        </section>
+    </main>
+    <footer class="app-footer"></footer>
+    <script src="site.js"></script>
+    <script src="lot-page.js"></script>
+</body>
+
+</html>

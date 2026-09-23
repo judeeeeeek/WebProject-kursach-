@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Вход — SdAssistance</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="auth.css">
+</head>
+
+<body class="auth-body">
+    <header class="auth-fg-header"><button type="button" aria-label="Меню">☰</button><a
+            href="index.html"><b>SD</b>Assistance<small>В партнерстве с SilverDAT®</small></a><span>Проведено торгов:
+            <b>12 345</b></span><a href="catalog.html">Поиск по лотам</a></header>
+    <main class="auth"><a class="auth-close" href="index.html" aria-label="Закрыть">×</a>
+        <h1>Авторизация</h1>
+        <form id="loginForm" class="form"><label><span class="sr-only">E-mail или телефон</span><input name="email"
+                    type="text" autocomplete="username" required placeholder="E-mail или телефон"></label><label><span
+                    class="sr-only">Пароль</span><input name="password" type="password" autocomplete="current-password"
+                    required minlength="6" placeholder="Пароль"></label><a class="forgot" href="contacts.html">Забыли
+                пароль?</a><button class="button button-dark">Войти</button>
+            <p>Нет аккаунта? <a href="register.html">Зарегистрироваться</a></p>
+            <details class="demo-accounts">
+                <summary>Демо-аккаунты для проверки</summary>Покупатель: anna@example.com<br>Продавец:
+                sergey@example.com<br>Администратор: dmitry@example.com<br>Пароль для всех: <b>123456</b>
+            </details>
+        </form>
+    </main>
+    <div class="toast"></div>
+    <script src="site.js"></script>
+    <script src="auth.js"></script>
+</body>
+
+</html>
